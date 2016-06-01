@@ -46,3 +46,8 @@ Observable.create(new Observable.OnSubscribe<String>() {
 ```
 
 When you need an Observable that does a specific set of things, for testing or exploratory coding. ObservableBuilder makes it easier. 
+
+Calling complete(), error(), or build() will create the observable with the events you defined. If you want to build an Observable that does not fit the RX Observable contract you can use UnsafeObservableBuilder
+
+## UnsafeObservableBuilder
+UnsafeObservableBuilder is just like an ObservableBuilder except you can call complete() and error() multiple times, and must call build() to build the final Observable
