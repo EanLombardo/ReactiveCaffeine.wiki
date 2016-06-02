@@ -1,4 +1,6 @@
-# Why DisposeBag
+[Javadoc](http://eanlombardo.github.io/ReactiveCaffeine/com/rxc/DisposeBag.html)
+
+## Why DisposeBag
 UI development with RXJava can be awesome. RXJava makes it easy to bind every field on a screen to an ever changing Observable that keeps the user constantly updated with the latest data. Unfortunately though the user will at some point close your awesome reactive UI and that's when things get a bit tricky. All of those Subscriptions need to be killed, otherwise when the data changes the Subscriptions will be trying to update a dead UI, usually crashing you app.
 
 ## The solution
