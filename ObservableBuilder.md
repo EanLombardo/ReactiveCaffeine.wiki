@@ -1,3 +1,5 @@
+[Javadoc](http://eanlombardo.github.io/ReactiveCaffeine/com/rxc/ObservableBuilder.html)
+
 Want an Observable that emits "Hi", then "Hola", then does nothing for a second, then prints out "Hello!!" in System.out, then emits "words" rests for 2 more seconds then completes. I don't either but it would be easy to do with ObservableBuilder
 
 ```Java
@@ -49,5 +51,5 @@ When you need an Observable that does a specific set of things, for testing or e
 
 Calling complete(), error(), or build() will create the observable with the events you defined. If you want to build an Observable that does not fit the RX Observable contract you can use UnsafeObservableBuilder
 
-## UnsafeObservableBuilder
+## UnsafeObservableBuilder - [Javadoc](http://eanlombardo.github.io/ReactiveCaffeine/com/rxc/UnsafeObservableBuilder.html)
 UnsafeObservableBuilder is just like an ObservableBuilder except you can call complete() and error() multiple times, and must call build() to build the final Observable
